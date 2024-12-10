@@ -9,7 +9,9 @@ Requires Lightning strike to work for some crafts (Armor, Totem)
 Recipe:
 
 Meteorite Ingot / Meteorite Ingot / Meteorite Ingot
+
 Block of Iron / Block of Iron / Block of Iron
+
 Block of Iron / Block of Iron / Block of Iron
 
 
