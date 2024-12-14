@@ -10,7 +10,7 @@ Recipe:
 
 Meteorite Ingot / Meteorite Ingot / Meteorite Ingot
 
-Block of Iron / Block of Iron / Block of Iron
+Block of Iron / Block of Copper / Block of Iron
 
 Block of Iron / Block of Iron / Block of Iron
 
